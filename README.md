@@ -5,7 +5,7 @@
 A web app that helps students with low battery find someone on campus who can lend a charger.
 
 ## Live demo
-https://your-username.github.io/power-help/
+https://srushtin761-star.github.io/power-help/
 
 ## Screens
 - Login
